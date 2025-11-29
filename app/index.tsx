@@ -1,25 +1,6 @@
-import {type FunctionComponent} from 'react'
-import {View, Text, StyleSheet} from 'react-native'
-import {StatusBar} from 'expo-status-bar'
+import { Redirect } from 'expo-router';
+import React from 'react';
 
-const styles = StyleSheet.create({
-  container: {
-    flex: 1,
-    backgroundColor: '#fff',
-    alignItems: 'center',
-    justifyContent: 'center',
-  },
-})
-
-const Index: FunctionComponent = () => {
-  return (
-    <>
-      <View style={styles.container}>
-        <Text>Open up /app/index.tsx to start working on your app!</Text>
-        <StatusBar style="auto" />
-      </View>
-    </>
-  )
+export default function Index() {
+  return <Redirect href="/home" />;
 }
-
-export default Index
