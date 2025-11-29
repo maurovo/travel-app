@@ -2,36 +2,74 @@
 
 **Vul hieronder verder aan zoals beschreven in de [projectopgave](https://javascript.pit-graduaten.be/evaluatie/mobile/pe.html).**
 
-## Scherm 1
+## Scherm 1: Homepagina
 
-_Screenshot en beschrijving van de functionaliteiten in het eerste scherm van je app._
+![alt text](image-1.png)
 
-## Scherm 2
+Op de Homepagina kunnen gebruikers navigeren tussen 3 opties:
 
-_Screenshot en beschrijving van de functionaliteiten in het eerste scherm van je app._
+- Een nieuwe reis starten: Hiermee kan de gebruiker een nieuwe reis plannen door bestemmingen toe te voegen. Dit leidt naar het scherm waar gebruikers bestemmingen kunnen selecteren.
 
-## Scherm 3
+- Eerdere reizen bekijken:
+Via deze knop kan de gebruiker een overzicht van eerdere geplande reizen bekijken. Dit scherm toont een lijst van opgeslagen reizen met details zoals bestemmingen, datums en eventuele notities.
 
-_Beschrijving van de functionaliteiten in het eerste scherm van je app._
+- Instellingen:
+Via deze knop kunnen gebruikers hun voorkeuren aanpassen, zoals notificaties en accountinstellingen.
 
-## Scherm 4
+## Scherm 2: Bestemmingenpagina
 
-_Beschrijving van de functionaliteiten in het eerste scherm van je app._
+![alt text](image.png)
+
+Op de Bestemmingenpagina kunnen gebruikers bestemmingen toevoegen aan hun reis. De belangrijkste onderdelen van dit scherm zijn:
+
+- Lijst van bestemmingen: 
+Een lijst van populaire bestemmingen wordt weergegeven met een afbeelding, naam en korte beschrijving.
+
+- Zoeken en filteren: Gebruikers kunnen zoeken naar specifieke bestemmingen en filteren op basis van voorkeuren (bijv. op land of type vakantie).
+
+- Selectie van bestemmingen: De gebruiker kan op een bestemming klikken om meer informatie te zien en deze toe te voegen aan hun reisplan.
+
+## Scherm 3: Reisoverzicht
+
+[Nog geen screenshot - scherm nog niet gemaakt]
+
+Op het Reisoverzicht-scherm kunnen gebruikers hun geplande reis inzien en aanpassen. Dit scherm bevat:
+
+Reisgegevens: 
+- Een overzicht van de geselecteerde bestemmingen, inclusief datums, accommodatie-informatie, en notities.
+
+Bewerkingen: 
+- Gebruikers kunnen bestemmingen toevoegen, verwijderen of aanpassen, bijvoorbeeld door de reisdata te wijzigen.
+
+- Opslaan van reisplan: Er is een optie om het reisplan op te slaan in de cloud of lokaal voor toekomstige referentie.
+
+## Scherm 4: Instellingenpagina
+
+[Nog geen screenshot - scherm nog niet gemaakt]
+
+Op de Instellingenpagina kunnen gebruikers hun voorkeuren en accountinstellingen aanpassen. De belangrijkste functionaliteiten zijn:
+
+- Gebruikersaccount: Gebruikers kunnen hun inloggegevens wijzigen, bijvoorbeeld hun naam of wachtwoord.
+
+- Notificaties: Gebruikers kunnen notificaties in- of uitschakelen voor herinneringen of updates over hun reis.
+
+- Feedback en ondersteuning: Er is een sectie waar gebruikers vragen kunnen stellen of feedback kunnen geven over de app.
 
 ## Native modules
 
-_Bespreek hier minstens twee native modules die je verwerkt in je applicatie.
-Lees de [projectopgave](https://javascript.pit-graduaten.be/evaluatie/mobile/project.html#native-modules) voor meer info over wat een native module juist is._
+**Geolocatie**: In de app wordt de geolocatie gebruikt om gebruikers te helpen bij het vinden van bestemmingen in de buurt of hun reisroute te plannen. Dit is een native module die toegang heeft tot de locatiegegevens van de gebruiker (via de GPS-functionaliteit van hun apparaat). Hiermee kunnen we bijvoorbeeld suggesties doen voor de dichtstbijzijnde hotels of restaurants op basis van hun huidige locatie.
+
+**Camera**: De camera-module wordt gebruikt om foto's van bestemmingen te maken of gebruikers in staat te stellen hun documenten of tickets te scannen. Dit biedt een extra laag van functionaliteit door het gebruik van de hardwarecapaciteit van het apparaat.
 
 ## Online services
 
-_Bespreek hier minstens één online service die je verwerkt in je applicatie.
-Lees de [projectopgave](https://javascript.pit-graduaten.be/evaluatie/mobile/project.html#online-services) voor meer info
-over wat een native module juist is._
+**Firebase**: Voor de cloudopslag van gebruikersgegevens gebruik ik Firebase. Dit biedt een eenvoudige manier om gegevens van de gebruiker, zoals opgeslagen reizen, in de cloud op te slaan. Firebase biedt ook real-time synchronisatie, zodat de gegevens van de gebruiker direct beschikbaar zijn op meerdere apparaten. Firebase Authentication wordt gebruikt voor het beheren van gebruikersaccounts, zodat gebruikers hun reisgegevens veilig kunnen opslaan en synchroniseren.
 
 ## Gestures & animaties
 
-_Bespreek hier waar je minstens één gesture en één animatie verwerkt in je applicatie._
+**Gesture**: In de app wordt een swipe gesture gebruikt om snel door een lijst van bestemmingen te bladeren. Gebruikers kunnen een bestemming naar links vegen om extra opties te zien (bijv. "Verwijderen" of "Toevoegen aan favorieten").
+
+**Animatie**: Een fade-in animatie wordt gebruikt wanneer een nieuwe bestemming aan de reis wordt toegevoegd. Dit zorgt voor een vloeiende overgang die het gebruikersgemak verbetert en een visueel aantrekkelijke ervaring biedt. Ook zijn er animaties wanneer de gebruiker van scherm wisselt, bijvoorbeeld een sliding transition.
 
 # Feedback
 
