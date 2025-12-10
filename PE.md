@@ -73,4 +73,16 @@ Op de Instellingenpagina kunnen gebruikers hun voorkeuren en accountinstellingen
 
 # Feedback
 
-**Wordt verder aangevuld door jouw docent.**
+Het topic vind ik zeker al goed. Hier kan je wel wat mee, enkel mag de uitvoering nog wat concreter. 
+
+Vergeet niet dat de meeste pagina's dynamisch moeten zijn. Hoe combineer je dit met firebase of gebruik je een andere API voor de bestemmingen bv.? 
+
+Je zegt Geolocatie en Camera te gebruiken bij native modules, maar die zie ik niet terugkomen in de schermen. 
+Geolocatie is ook niet altijd even simpel, dus voorzie hier een plan B indien die niet werkt zoals je in gedachten hebt. 
+Probeer vooral niet vast te lopen op bepaalde functionaliteiten.
+
+De basis vereisten worden wel vermeld, maar zijn voor mij niet altijd duidelijk waar dat ze geïmplementeerd gaan worden. 
+Voorzie daarom bij je final upload ook een overzichtje van de functionaliteiten. 
+Succes! 
+
+
