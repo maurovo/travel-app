@@ -1,13 +1,7 @@
-import { useNavigation } from 'expo-router';
+import {Href, router} from 'expo-router'
+import { Destination } from '../../types/destination';
 import React, { FunctionComponent } from 'react';
 import { FlatList, Image, StyleSheet, Text, TouchableOpacity, View } from 'react-native';
-
-interface Destination {
-  id: string;
-  name: string;
-  image: string;
-  description: string;
-}
 
 const destinations: Destination[] = [
   { id: '1', name: 'Parijs', image: 'https://img.static-af.com/transform/45cb9a13-b167-4842-8ea8-05d0cc7a4d04/', description: 'De stad van de liefde.' },
@@ -16,12 +10,14 @@ const destinations: Destination[] = [
 ];
 
 const DestinationsPage: FunctionComponent = () => {
-  const navigation = useNavigation();
 
   const renderItem = ({ item }: { item: Destination }) => (
     <TouchableOpacity 
       style={styles.destinationCard}
-      //onPress={() => navigation.navigate('DestinationDetails', { destinationId: item.id })}
+      onPress={() => router.push({
+        pathname: "/destinations/[id]",
+        params: { id: item.id, name: item.name }
+      })}
     >
       <Image source={{ uri: item.image }} style={styles.image} />
       <Text style={styles.name}>{item.name}</Text>
