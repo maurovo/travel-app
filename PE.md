@@ -2,9 +2,20 @@
 
 **Vul hieronder verder aan zoals beschreven in de [projectopgave](https://javascript.pit-graduaten.be/evaluatie/mobile/pe.html).**
 
-## Scherm 1: Homepagina
+## Scherm 1: Loginpagina
+
+![img.png](img.png)
+
+## Scherm 2: Homepagina (Mijn reizen)
+
+Mockup:
 
 ![alt text](image-1.png)
+
+Final build:
+
+![img_1.png](img_1.png)
+
 
 Op de Homepagina kunnen gebruikers navigeren tussen 3 opties:
 
@@ -16,9 +27,15 @@ Via deze knop kan de gebruiker een overzicht van eerdere geplande reizen bekijke
 - Instellingen:
 Via deze knop kunnen gebruikers hun voorkeuren aanpassen, zoals notificaties en accountinstellingen.
 
-## Scherm 2: Bestemmingenpagina
+## Scherm 3: Bestemmingenpagina (Ontdekken)
+
+Mockup:
 
 ![alt text](image.png)
+
+Final build:
+
+![img_2.png](img_2.png)
 
 Op de Bestemmingenpagina kunnen gebruikers bestemmingen toevoegen aan hun reis. De belangrijkste onderdelen van dit scherm zijn:
 
@@ -29,9 +46,15 @@ Een lijst van populaire bestemmingen wordt weergegeven met een afbeelding, naam 
 
 - Selectie van bestemmingen: De gebruiker kan op een bestemming klikken om meer informatie te zien en deze toe te voegen aan hun reisplan.
 
-## Scherm 3: Reisoverzicht
+## Scherm 4: Reisoverzicht (Reis details plannen en aanpassen)
 
-[Nog geen screenshot - scherm nog niet gemaakt]
+Plannen:
+
+![img_3.png](img_3.png)
+
+Aanpassen:
+
+![img_6.png](img_6.png)
 
 Op het Reisoverzicht-scherm kunnen gebruikers hun geplande reis inzien en aanpassen. Dit scherm bevat:
 
@@ -43,9 +66,9 @@ Bewerkingen:
 
 - Opslaan van reisplan: Er is een optie om het reisplan op te slaan in de cloud of lokaal voor toekomstige referentie.
 
-## Scherm 4: Instellingenpagina
+## Scherm 5: Instellingenpagina
 
-[Nog geen screenshot - scherm nog niet gemaakt]
+![img_5.png](img_5.png)
 
 Op de Instellingenpagina kunnen gebruikers hun voorkeuren en accountinstellingen aanpassen. De belangrijkste functionaliteiten zijn:
 
