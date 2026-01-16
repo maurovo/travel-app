@@ -1,29 +1,55 @@
-import Ionicons from '@expo/vector-icons/Ionicons'
-import { Tabs } from 'expo-router'
-import React, { FunctionComponent } from 'react'
+import React from 'react';
+import { useEffect } from 'react';
+import { Stack, useRouter, useSegments } from 'expo-router';
+import {AuthProvider, useAuth} from '@/context/AuthContext'
+import {ActivityIndicator, View} from 'react-native'
+import { StatusBar } from 'expo-status-bar';
+import {GestureHandlerRootView} from 'react-native-gesture-handler'
+import { ThemeProvider, useTheme } from '@/context/ThemeContext';
 
-const RootLayout: FunctionComponent = () => {
-  return (
-    <Tabs
-      screenOptions={{
-        tabBarActiveTintColor: '#3b82f6',
-        headerShown: false,
-      }}>
-      <Tabs.Screen
-        name="home"
-        options={{
-          title: 'Home',
-          tabBarIcon: ({color, size}) => <Ionicons name="home" size={size} color={color} />,
-        }}
-      />
-      <Tabs.Screen
-        name="destinations"
-        options={{
-          title: 'Destinations',
-          tabBarIcon: ({color, size}) => <Ionicons name="airplane" size={size} color={color} />,
-        }}
-      />
-    </Tabs>
-  )
+function RootLayoutNav() {
+  const { user, loading } = useAuth();
+  const segments = useSegments();
+  const router = useRouter();
+  const { isDarkMode } = useTheme();
+
+  useEffect(() => {
+    if (loading) return;
+
+    const inAuthGroup = segments[0] === '(auth)';
+
+    if (!user && !inAuthGroup) {
+      router.replace('/(auth)/login');
+    } else if (user && inAuthGroup) {
+      router.replace('/(tabs)/home');
+    }
+  }, [user, loading, segments, router]);
+
+  if (loading) {
+    return (
+      <View style={{ flex: 1, justifyContent: 'center', backgroundColor: isDarkMode ? '#0f172a' : '#fff' }}>
+        <ActivityIndicator size="large" color="#3b82f6" />
+      </View>
+    );
+  }
+
+  return <>
+    <StatusBar style={isDarkMode ? 'light' : 'dark'} />
+    <Stack screenOptions={{ headerShown: false }}>
+      <Stack.Screen name="(auth)/login" />
+      <Stack.Screen name="(tabs)" />
+    </Stack>
+  </>
 }
-export default RootLayout
+
+export default function RootLayout() {
+  return (
+    <ThemeProvider>
+    <GestureHandlerRootView style={{ flex: 1 }}>
+    <AuthProvider>
+      <RootLayoutNav />
+    </AuthProvider>
+    </GestureHandlerRootView>
+    </ThemeProvider>
+  );
+}
